@@ -1,0 +1,1 @@
+-g -Wall  -I.    -D_GNU_SOURCE:arm:/home/forlinx/work/lichee/out/sun8iw11p1/linux/common/buildroot/host/opt/ext-toolchain/bin/arm-linux-gnueabihf-
